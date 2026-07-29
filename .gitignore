@@ -15,6 +15,9 @@ packages/ai/src/providers/.model-generation-*/
 # Environment
 .env
 
+# Code analysis
+.codegraph/
+
 # Editor files
 .vscode/
 .zed/
